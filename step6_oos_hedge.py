@@ -54,6 +54,8 @@ def summary() -> pd.DataFrame:
                 "hedged_sd_ann_pct": sd * np.sqrt(12) * 100,
                 "var_reduction_pct": (1 - sd ** 2 / np.var(y, ddof=1)) * 100,
                 "pred_loglik": float(df[llc].sum()) if llc else np.nan,
+                # β一定とのヘッジ後リターンの差（= β予測の差 × 市場超過リターン）の年率標準偏差
+                "diff_vs_const_sd_ann_pct": np.std(h[key] - h["const"], ddof=1) * np.sqrt(12) * 100 if llc else np.nan,
             }
             rows.append(row)
     out = pd.DataFrame(rows)

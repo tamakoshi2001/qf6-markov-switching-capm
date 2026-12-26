@@ -13,7 +13,7 @@ source .venv/bin/activate
 pip install -r requirements.txt
 ```
 
-次の順に実行します。`step2`、`step5`、`step7`、`step7b` は時間がかかります。
+次の順に実行します。`step2`、`step5`、`step7` は時間がかかります。
 
 ```bash
 python step1_ms_capm_basic.py
@@ -24,8 +24,6 @@ python step4b_verify_ms_vs_pf.py
 python step5_oos_rolling_vs_ms.py
 python step7_oos_kf_pf.py
 python step6_oos_hedge.py
-python step7b_pf_predictive_sd.py
-python step7c_verify_wf_risk.py
 python make_figs_v2.py
 ```
 
@@ -52,8 +50,6 @@ python make_figs_v2.py
 | `step5_oos_rolling_vs_ms.py` | 過去のデータだけを使う予測（β一定、36ヶ月窓、逐次MS） | 表5 |
 | `step7_oos_kf_pf.py` | 同じ予測をカルマンフィルターと粒子フィルタで計算 | 表5 |
 | `step6_oos_hedge.py` | 予測した β によるヘッジの効果 | 表5 |
-| `step7b_pf_predictive_sd.py` | 粒子フィルタが予測した標準偏差 | 表6 |
-| `step7c_verify_wf_risk.py` | 予測した標準偏差と実際の値を期間ごとに比較 | 表6 |
 | `make_figs_v2.py` | レポートの図 | 図1〜図6 |
 | `qf5/` | 第5回課題から複製したモジュールと推定結果 | |
 | `data/` | 月次リターンとFF金利（講義の配布データ） | |

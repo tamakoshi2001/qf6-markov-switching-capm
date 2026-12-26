@@ -20,6 +20,10 @@ Regime_Switch_MCMC_J=2.xlsm
 regime_switching_capm.R
 output/
 output_py/step7_prior_ref/
+step7b_pf_predictive_sd.py
+step7c_verify_wf_risk.py
+output_py/step7b_*
+output_py/step7c_*
 qf5/output_py/
 
 # レポートで使わない図（本文の図は figv2_a〜f）
