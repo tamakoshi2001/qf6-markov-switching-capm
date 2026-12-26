@@ -1,0 +1,29 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+
+# レポート本体（個人情報を含むため公開しない）
+report_*
+*.aux
+*.dvi
+*.log
+*.out
+*.synctex.gz
+
+# 講義の配布資料
+数量ファイナンス特論*.pdf
+Regime_Switch_MCMC_J=2.xlsm
+
+# 手元の試行と旧版（レポートでは使わない）
+regime_switching_capm.R
+output/
+output_py/step7_prior_ref/
+qf5/output_py/
+
+# レポートで使わない図（本文の図は figv2_a〜f）
+output_py/*.pdf
+output_py/*.png
+!output_py/figv2_[a-f]_*.pdf
+!output_py/figv2_[a-f]_*.png
